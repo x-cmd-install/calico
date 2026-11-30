@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,435 · **Forks**: 1,626 · **Open issues**: 3,720 · **Contributors**: 438
+- **Stars**: 7,437 · **Forks**: 1,626 · **Open issues**: 3,720 · **Contributors**: 438
 
 ## Totals (cumulative)
 
-- **Releases**: 250 · **Merged PRs**: 9342 · **Open PRs**: 216 · **Closed issues**: 3631 · **Open issues**: 89 · **Commits**: 41223
+- **Releases**: 250 · **Merged PRs**: 9342 · **Open PRs**: 220 · **Closed issues**: 3631 · **Open issues**: 89 · **Commits**: 41223
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 2 | 194 | 71 | 6 | 16 | 253 |
-| last60d | 2026-09-30 | 4 | 458 | 106 | 19 | 23 | 613 |
-| 90d | 2026-08-31 | 4 | 786 | 123 | 37 | 24 | 991 |
-| last180d | 2026-06-02 | 8 | 1409 | 166 | 86 | 38 | 2762 |
-| 360d | 2025-12-04 | 14 | 2466 | 205 | 178 | 46 | 5376 |
-| last720d | 2024-12-09 | 32 | 3850 | 216 | 462 | 61 | 6759 |
+| 30d | 2026-10-31 | 2 | 192 | 75 | 5 | 15 | 253 |
+| last60d | 2026-10-01 | 4 | 451 | 106 | 18 | 22 | 613 |
+| 90d | 2026-09-01 | 4 | 772 | 127 | 37 | 24 | 991 |
+| last180d | 2026-06-03 | 8 | 1398 | 169 | 83 | 38 | 2762 |
+| 360d | 2025-12-05 | 14 | 2458 | 209 | 177 | 46 | 5376 |
+| last720d | 2024-12-10 | 32 | 3847 | 220 | 462 | 61 | 6748 |
 
 ## Release assets
 
@@ -86,6 +86,15 @@ Lowest-scoring checks:
 | [SHA256SUMS](https://github.com/projectcalico/calico/releases/download/v3.33.1/SHA256SUMS) | 1.3 KiB | `other` |
 | [tigera-operator-v3.33.1.tgz](https://github.com/projectcalico/calico/releases/download/v3.33.1/tigera-operator-v3.33.1.tgz) | 12.1 KiB | `native/unknown` |
 
+## Distribution status
+
+Reported by **15** distros on [repology.org](https://repology.org/project/calico). **1** are ✅ on the latest upstream release, **13** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `3.33.1` | ✅ latest |
+| Nix unstable | `3.32.4` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for calico lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `calico` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -95,4 +104,4 @@ Install metadata for calico lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:54:49Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:48:11Z._

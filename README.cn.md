@@ -48,22 +48,22 @@ x install calico
 
 ## 流行度
 
-- **Star**: 7,435 · **Fork**: 1,626 · **开放 issue**: 3,720 · **贡献者**: 438
+- **Star**: 7,437 · **Fork**: 1,626 · **开放 issue**: 3,720 · **贡献者**: 438
 
 ## 累计统计
 
-- **发布数**: 250 · **已合并 PR**: 9342 · **开放 PR**: 216 · **已关闭 issue**: 3631 · **开放 issue**: 89 · **提交数**: 41223
+- **发布数**: 250 · **已合并 PR**: 9342 · **开放 PR**: 220 · **已关闭 issue**: 3631 · **开放 issue**: 89 · **提交数**: 41223
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 2 | 194 | 71 | 6 | 16 | 253 |
-| last60d | 2026-09-30 | 4 | 458 | 106 | 19 | 23 | 613 |
-| 90d | 2026-08-31 | 4 | 786 | 123 | 37 | 24 | 991 |
-| last180d | 2026-06-02 | 8 | 1409 | 166 | 86 | 38 | 2762 |
-| 360d | 2025-12-04 | 14 | 2466 | 205 | 178 | 46 | 5376 |
-| last720d | 2024-12-09 | 32 | 3850 | 216 | 462 | 61 | 6759 |
+| 30d | 2026-10-31 | 2 | 192 | 75 | 5 | 15 | 253 |
+| last60d | 2026-10-01 | 4 | 451 | 106 | 18 | 22 | 613 |
+| 90d | 2026-09-01 | 4 | 772 | 127 | 37 | 24 | 991 |
+| last180d | 2026-06-03 | 8 | 1398 | 169 | 83 | 38 | 2762 |
+| 360d | 2025-12-05 | 14 | 2458 | 209 | 177 | 46 | 5376 |
+| last720d | 2024-12-10 | 32 | 3847 | 220 | 462 | 61 | 6748 |
 
 ## Release 资产
 
@@ -86,6 +86,15 @@ x install calico
 | [SHA256SUMS](https://github.com/projectcalico/calico/releases/download/v3.33.1/SHA256SUMS) | 1.3 KiB | `other` |
 | [tigera-operator-v3.33.1.tgz](https://github.com/projectcalico/calico/releases/download/v3.33.1/tigera-operator-v3.33.1.tgz) | 12.1 KiB | `native/unknown` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/calico) 上共有 **15** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**13** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `3.33.1` | ✅ latest |
+| Nix unstable | `3.32.4` | ⚠️ outdated |
+
 ## 改进这些数据
 
 calico 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `calico` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -95,4 +104,4 @@ calico 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261129.yml` · 2026-11-29T08:54:50Z._
+_数据快照: `data/card/261130.yml` · 2026-11-30T09:48:13Z._
