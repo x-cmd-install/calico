@@ -1,3 +1,15 @@
+- repo: aur
+  srcname: calicoctl
+  binname: calicoctl
+  visiblename: calicoctl
+  version: 3.32.1
+  origversion: 3.32.1-1
+  status: outdated
+  summary: Calico CLI tool
+  maintainers:
+    - nltimv@aur
+  licenses:
+    - Apache
 - repo: aixtoolbox
   srcname: calicoctl
   visiblename: calicoctl
@@ -45,18 +57,6 @@
     - Apache-2.0 AND GPL-2.0-or-later
   categories:
     - System/Configuration/Networking
-- repo: aur
-  srcname: calicoctl
-  binname: calicoctl
-  visiblename: calicoctl
-  version: 3.32.1
-  origversion: 3.32.1-1
-  status: outdated
-  summary: Calico CLI tool
-  maintainers:
-    - nltimv@aur
-  licenses:
-    - Apache
 - repo: aur
   srcname: calicoctl-bin
   binname: calicoctl-bin
@@ -145,6 +145,17 @@
   srcname: calicoctl
   visiblename: calicoctl
   version: 3.31.5
+  origversion: null
+  status: outdated
+  summary: Cloud native networking and network security
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: calicoctl
+  visiblename: calicoctl
+  version: 3.32.4
   origversion: null
   status: outdated
   summary: Cloud native networking and network security
