@@ -14,12 +14,12 @@ x install calico
 
 ## Code insight
 
-Total: **1,269,065** lines of code across **4498** files in the top 5 languages.
+Total: **1,279,166** lines of code across **4519** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 700,741 | 119,300 | 102,689 | 3204 |
-| Yaml | 460,467 | 3,594 | 1,560 | 441 |
+| Go | 710,113 | 120,551 | 103,576 | 3225 |
+| Yaml | 461,006 | 3,600 | 1,560 | 441 |
 | Python | 30,155 | 6,844 | 4,801 | 135 |
 | ForgeConfig | 22,256 | 6,488 | 1 | 539 |
 | Tsx | 13,168 | 89 | 1,765 | 179 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.33.1` (2026-11-16)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-08
 - **Assets in release**: 16
 
 ## Popularity
 
-- **Stars**: 7,445 · **Forks**: 1,630 · **Open issues**: 3,725 · **Contributors**: 439
+- **Stars**: 7,445 · **Forks**: 1,634 · **Open issues**: 3,727 · **Contributors**: 439
 
 ## Totals (cumulative)
 
-- **Releases**: 250 · **Merged PRs**: 9413 · **Open PRs**: 220 · **Closed issues**: 3633 · **Open issues**: 92 · **Commits**: 41350
+- **Releases**: 250 · **Merged PRs**: 9441 · **Open PRs**: 212 · **Closed issues**: 3637 · **Open issues**: 90 · **Commits**: 41391
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 2 | 188 | 84 | 5 | 16 | 318 |
-| last60d | 2026-10-08 | 3 | 448 | 115 | 16 | 23 | 673 |
-| 90d | 2026-09-08 | 4 | 750 | 137 | 40 | 26 | 1011 |
-| last180d | 2026-06-10 | 8 | 1434 | 173 | 81 | 41 | 2799 |
-| 360d | 2025-12-12 | 14 | 2498 | 210 | 175 | 47 | 5443 |
-| last720d | 2024-12-17 | 32 | 3902 | 220 | 455 | 64 | 6812 |
+| 30d | 2026-11-08 | 2 | 216 | 77 | 9 | 14 | 358 |
+| last60d | 2026-10-09 | 3 | 466 | 107 | 20 | 21 | 713 |
+| 90d | 2026-09-09 | 4 | 757 | 128 | 39 | 24 | 1051 |
+| last180d | 2026-06-11 | 8 | 1458 | 165 | 85 | 39 | 2839 |
+| 360d | 2025-12-13 | 14 | 2525 | 202 | 179 | 45 | 5483 |
+| last720d | 2024-12-18 | 32 | 3924 | 212 | 456 | 62 | 6837 |
 
 ## Release assets
 
@@ -86,15 +86,6 @@ Lowest-scoring checks:
 | [SHA256SUMS](https://github.com/projectcalico/calico/releases/download/v3.33.1/SHA256SUMS) | 1.3 KiB | `other` |
 | [tigera-operator-v3.33.1.tgz](https://github.com/projectcalico/calico/releases/download/v3.33.1/tigera-operator-v3.33.1.tgz) | 12.1 KiB | `native/unknown` |
 
-## Distribution status
-
-Reported by **16** distros on [repology.org](https://repology.org/project/calico). **1** are ✅ on the latest upstream release, **14** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `3.33.1` | ✅ latest |
-| Nix unstable | `3.32.4` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for calico lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `calico` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -104,4 +95,4 @@ Install metadata for calico lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261207.yml` · 2026-12-07T09:37:21Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:31:35Z._
