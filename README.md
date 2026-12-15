@@ -14,12 +14,12 @@ x install calico
 
 ## Code insight
 
-Total: **1,291,866** lines of code across **4569** files in the top 5 languages.
+Total: **1,294,989** lines of code across **4579** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 719,785 | 122,103 | 104,552 | 3260 |
-| Yaml | 464,393 | 3,619 | 1,565 | 456 |
+| Go | 722,401 | 122,633 | 104,908 | 3270 |
+| Yaml | 464,457 | 3,627 | 1,565 | 456 |
 | Python | 30,196 | 6,880 | 4,811 | 135 |
 | ForgeConfig | 22,258 | 6,488 | 1 | 539 |
 | Tsx | 13,168 | 89 | 1,765 | 179 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.33.1` (2026-11-16)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-15
 - **Assets in release**: 16
 
 ## Popularity
 
-- **Stars**: 7,449 · **Forks**: 1,639 · **Open issues**: 3,735 · **Contributors**: 444
+- **Stars**: 7,451 · **Forks**: 1,641 · **Open issues**: 3,735 · **Contributors**: 445
 
 ## Totals (cumulative)
 
-- **Releases**: 250 · **Merged PRs**: 9502 · **Open PRs**: 221 · **Closed issues**: 3652 · **Open issues**: 83 · **Commits**: 41526
+- **Releases**: 250 · **Merged PRs**: 9555 · **Open PRs**: 210 · **Closed issues**: 3654 · **Open issues**: 81 · **Commits**: 41605
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 224 | 87 | 11 | 18 | 406 |
-| last60d | 2026-10-15 | 3 | 464 | 117 | 21 | 24 | 766 |
-| 90d | 2026-09-15 | 4 | 748 | 134 | 40 | 27 | 1128 |
-| last180d | 2026-06-17 | 8 | 1479 | 176 | 88 | 39 | 2887 |
-| 360d | 2025-12-19 | 14 | 2552 | 212 | 180 | 46 | 5619 |
-| last720d | 2024-12-24 | 32 | 3973 | 220 | 456 | 61 | 6928 |
+| 30d | 2026-11-15 | 1 | 276 | 77 | 12 | 17 | 482 |
+| last60d | 2026-10-16 | 3 | 510 | 105 | 22 | 23 | 843 |
+| 90d | 2026-09-16 | 4 | 786 | 123 | 40 | 26 | 1205 |
+| last180d | 2026-06-18 | 8 | 1520 | 166 | 90 | 37 | 2964 |
+| 360d | 2025-12-20 | 13 | 2605 | 201 | 182 | 44 | 5696 |
+| last720d | 2024-12-25 | 32 | 4026 | 209 | 457 | 59 | 7003 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for calico lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:58:47Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:18:27Z._
