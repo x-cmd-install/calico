@@ -14,11 +14,11 @@ x install calico
 
 ## Code insight
 
-Total: **1,298,553** lines of code across **4595** files in the top 5 languages.
+Total: **1,298,598** lines of code across **4595** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 725,352 | 123,211 | 105,190 | 3286 |
+| Go | 725,397 | 123,218 | 105,192 | 3286 |
 | Yaml | 465,024 | 3,639 | 1,565 | 456 |
 | Python | 30,196 | 6,880 | 4,811 | 135 |
 | ForgeConfig | 22,258 | 6,488 | 1 | 539 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,455 · **Forks**: 1,640 · **Open issues**: 3,738 · **Contributors**: 445
+- **Stars**: 7,456 · **Forks**: 1,641 · **Open issues**: 3,738 · **Contributors**: 445
 
 ## Totals (cumulative)
 
-- **Releases**: 250 · **Merged PRs**: 9624 · **Open PRs**: 214 · **Closed issues**: 3655 · **Open issues**: 83 · **Commits**: 41669
+- **Releases**: 250 · **Merged PRs**: 9626 · **Open PRs**: 213 · **Closed issues**: 3656 · **Open issues**: 82 · **Commits**: 41671
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 309 | 77 | 12 | 18 | 547 |
-| last60d | 2026-10-20 | 3 | 552 | 107 | 21 | 23 | 908 |
-| 90d | 2026-09-20 | 4 | 837 | 127 | 36 | 28 | 1270 |
-| last180d | 2026-06-22 | 7 | 1576 | 168 | 91 | 39 | 3029 |
-| 360d | 2025-12-24 | 13 | 2674 | 205 | 183 | 46 | 5761 |
-| last720d | 2024-12-29 | 32 | 4093 | 213 | 455 | 61 | 7063 |
+| 30d | 2026-11-20 | 0 | 295 | 76 | 9 | 16 | 442 |
+| last60d | 2026-10-21 | 3 | 544 | 106 | 22 | 22 | 818 |
+| 90d | 2026-09-21 | 4 | 826 | 125 | 36 | 27 | 1183 |
+| last180d | 2026-06-23 | 7 | 1565 | 166 | 92 | 38 | 2859 |
+| 360d | 2025-12-25 | 13 | 2676 | 204 | 184 | 45 | 5753 |
+| last720d | 2024-12-30 | 32 | 4093 | 212 | 454 | 60 | 7065 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for calico lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:07:23Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T06:00:45Z._
