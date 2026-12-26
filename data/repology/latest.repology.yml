@@ -9,6 +9,34 @@
     - ASL 2.0
   categories:
     - Applications/System
+- repo: homebrew
+  srcname: calicoctl
+  visiblename: calicoctl
+  version: 3.33.1
+  origversion: null
+  status: newest
+  summary: Calico CLI tool
+- repo: kali_rolling
+  subrepo: main
+  srcname: calico
+  binnames:
+    - calicoctl
+  visiblename: calico
+  version: 3.33.0
+  origversion: 3.33.0+ds-0kali1
+  status: outdated
+  maintainers:
+    - devel@kali.org
+    - sophie@kali.org
+  categories:
+    - misc
+- repo: homebrew
+  srcname: calicoctl
+  visiblename: calicoctl
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Calico CLI tool
 - repo: alt_p11
   srcname: calico
   binnames:
@@ -69,34 +97,6 @@
     - grainrigi@aur
   licenses:
     - Apache
-- repo: homebrew
-  srcname: calicoctl
-  visiblename: calicoctl
-  version: 3.33.1
-  origversion: null
-  status: newest
-  summary: Calico CLI tool
-- repo: homebrew
-  srcname: calicoctl
-  visiblename: calicoctl
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Calico CLI tool
-- repo: kali_rolling
-  subrepo: main
-  srcname: calico
-  binnames:
-    - calicoctl
-  visiblename: calico
-  version: 3.33.0
-  origversion: 3.33.0+ds-0kali1
-  status: outdated
-  maintainers:
-    - devel@kali.org
-    - sophie@kali.org
-  categories:
-    - misc
 - repo: nix_stable_24_05
   srcname: calicoctl
   visiblename: calicoctl
