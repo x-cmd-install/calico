@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,472 · **Forks**: 1,650 · **Open issues**: 3,743 · **Contributors**: 445
+- **Stars**: 7,473 · **Forks**: 1,649 · **Open issues**: 3,743 · **Contributors**: 445
 
 ## Totals (cumulative)
 
-- **Releases**: 250 · **Merged PRs**: 9709 · **Open PRs**: 236 · **Closed issues**: 3657 · **Open issues**: 86 · **Commits**: 41786
+- **Releases**: 250 · **Merged PRs**: 9709 · **Open PRs**: 237 · **Closed issues**: 3657 · **Open issues**: 86 · **Commits**: 41786
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 273 | 91 | 7 | 14 | 429 |
-| last60d | 2026-11-02 | 2 | 534 | 122 | 17 | 25 | 850 |
-| 90d | 2026-10-03 | 3 | 789 | 146 | 32 | 29 | 1216 |
-| last180d | 2026-07-05 | 6 | 1593 | 185 | 87 | 41 | 2838 |
-| 360d | 2026-01-06 | 13 | 2739 | 227 | 178 | 49 | 5820 |
-| last720d | 2025-01-11 | 32 | 4146 | 235 | 447 | 64 | 7136 |
+| 30d | 2026-12-03 | 0 | 259 | 88 | 5 | 13 | 429 |
+| last60d | 2026-11-03 | 2 | 527 | 123 | 17 | 25 | 850 |
+| 90d | 2026-10-04 | 3 | 789 | 147 | 32 | 29 | 1216 |
+| last180d | 2026-07-06 | 6 | 1587 | 186 | 85 | 41 | 2838 |
+| 360d | 2026-01-07 | 13 | 2733 | 228 | 178 | 49 | 5820 |
+| last720d | 2025-01-12 | 32 | 4146 | 236 | 447 | 64 | 7136 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for calico lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T08:08:02Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:39:06Z._
